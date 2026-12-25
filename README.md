@@ -1,6 +1,6 @@
 91探花｜91Tanhua Official Links & Latest Address
 
-📅 Updated: 2026-11-12
+📅 Updated: 2026-12-25
 
 🔥 91探花官方最新地址 & 导航页 | 91Tanhua Official Access Page
 
@@ -13,7 +13,7 @@ This GitHub page is maintained to publish the latest working links, official acc
 🌐 最新访问入口 | Latest Website Access
 ✅ 免翻墙入口 | No VPN Required
 
-https://91tanhua3.com
+https://91tanhua6.com
 
 🌍 备用入口 | Backup Website
 
